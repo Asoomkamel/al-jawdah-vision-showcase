@@ -35,12 +35,29 @@ Central kitchens, restaurant chains, catering hubs, and food manufacturing plant
   <img src="assets/al_jawdah_live_demo.gif" alt="Al-Jawdah Vision Live Kitchen Hygiene & PDPL E2E Demo" width="100%"/>
 </div>
 
-### Live Full-Length HD Dashboard Demos (`1440×900`)
+### Live Full-Motion Real Staff Video Demos (`15 FPS HD`)
 
-| # | Live Dashboard Demonstration | Verified Capabilities | HD Video |
+| # | Live-Action Real Motion Video | Verified Capabilities During Live Movement | HD Video |
 | :---: | :--- | :--- | :---: |
-| **1** | **Real-Time Kitchen Hygiene Audit & Saudi PDPL Face-Blur** | `100%` compliant chef vs. bare-hands/hairnet/apron breaches (`629 ms`) vs. mixed team + phone violation + live **PDPL Auto Face-Blur** toggle | [🎬 Watch MP4](assets/demo_01_live_hygiene_pdpl_audit.mp4) |
-| **2** | **Live Kitchen Shift Video Audit, CAPA Workflow & SFDA Report** | Continuous shift video analysis (`7.5s` audited in `7.07s` on GPU) + CAPA Start/Close ticket workflow + Kitchen Zones + **Printable SFDA / HACCP Report** | [🎬 Watch MP4](assets/demo_02_video_shift_capa_sfda_report.mp4) |
+| **1** | **Commercial Kitchen Line — Moving Chefs & Staff (`CAM-01`)** | Real-time tracking of `4` moving kitchen staff (`211` frames) detecting bare-hand food handling, missing hairnets & compliance score HUD | [🎬 Watch MP4 (4.2 MB)](assets/demo_01_live_hygiene_pdpl_audit.mp4) |
+| **2** | **Restaurant & Buffet Counter + Live PDPL Blur (`CAM-02`)** | Real-time multi-staff tracking (`4` moving staff · `212` frames) on a restaurant/buffet line with automatic **Saudi PDPL Face-Blur** activation mid-stream | [🎬 Watch MP4 (2.8 MB)](assets/demo_02_video_shift_capa_sfda_report.mp4) |
+
+<br/>
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/proof_live_kitchen_motion.jpg" alt="Live Motion Commercial Kitchen Audit — Al-Jawdah Vision" width="100%"/>
+      <br/>
+      <sub><b>Live Kitchen Frame (`CAM-01`):</b> 4 moving staff tracked with real-time bare-hands &amp; hairnet alerts.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/proof_live_buffet_counter.jpg" alt="Live Motion Restaurant & Buffet Counter Audit" width="100%"/>
+      <br/>
+      <sub><b>Live Restaurant &amp; Buffet Line (`CAM-02`):</b> Multi-worker tracking + live Saudi PDPL face anonymization.</sub>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
@@ -86,9 +103,9 @@ Central kitchens, restaurant chains, catering hubs, and food manufacturing plant
 - **Zone-Aware Policies & WHO Handwash Compliance:** Tailored rules per kitchen zone (`RTE Prep`, `Cooking/Grill`, `WHO ≥ 20s Handwash Station`) with temporal stabilization to eliminate fleeting false positives.
 - **Saudi PDPL Privacy & Closed-Loop CAPA:** Automatic face blurring on evidence snapshots and reports, full `Open → In Progress → Closed with Proof` remediation tracking, plus 1-click printable **SFDA / HACCP** reports & **Excel CSV** exports.
 
-## SFDA / MOMAH / HACCP Compliance Coverage
+## Expanded SFDA / MOMAH / HACCP Coverage (`15` Rules · `9` Hospitality Zones)
 
-Covers **10 standardized regulatory rules** including `NO_HAIRNET`, `NO_GLOVES`, `NO_MASK`, `INCORRECT_MASK`, `NO_APRON`, `PHONE_IN_PREP`, `SMOKING_EATING`, `GLOVE_FACE_TOUCH`, `HANDWASH_SHORT (< 20s)`, and `LENS_OBSTRUCTED`.
+Covers **9 operational zones** (`Buffet & Fast-Food Counters`, `Restaurant Dining & Serving Halls`, `Cashier / POS Counters`, `Bakeries & Cafés`, `RTE Prep`, `Hot Cooking`, `WHO Handwash Stations`, `Cold/Dry Storage`, `General Kitchen`) and **15 regulatory rules** including `UNCOVERED_BUFFET_FOOD`, `CASH_FOOD_CONTAMINATION`, `OVERFLOWING_WASTE`, `FLOOR_SPILL_CLUTTER`, `NO_BEARD_NET_JEWELRY`, `NO_HAIRNET`, `NO_GLOVES`, `NO_MASK`, `INCORRECT_MASK`, `NO_APRON`, `PHONE_IN_PREP`, `SMOKING_EATING`, `GLOVE_FACE_TOUCH`, `HANDWASH_SHORT (< 20s)`, and `LENS_OBSTRUCTED`.
 
 ## Creator & Demo / Licensing Inquiries
 
